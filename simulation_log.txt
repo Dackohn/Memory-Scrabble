@@ -1,0 +1,414 @@
+=== Simulation log for http://localhost:8080 ===
+Discovered board size: 10x5
+Players: ['P1', 'P2', 'P3', 'P4'], moves_each=100, sleep=[0.1ms..2ms]
+Starting threads...
+
+[P2] move 001 (9,4) 200 OK v="6" time=5.89ms
+[P1] move 001 (1,0) 200 OK v="8" time=7.24ms
+[P4] move 001 (9,2) 200 OK v="10" time=5.95ms
+[P3] move 001 (9,3) 200 OK v="12" time=7.76ms
+[P2] move 002 (3,3) 200 OK v="14" time=6.29ms
+[P1] move 002 (1,3) 200 OK v="16" time=4.25ms
+[P4] move 002 (7,4) 200 OK v="18" time=3.70ms
+[P3] move 002 (0,4) 200 OK v="20" time=3.79ms
+[P1] move 003 (3,1) 200 OK v="23" time=3.64ms
+[P2] move 003 (9,3) 200 OK v="25" time=4.63ms
+[P4] move 003 (5,3) 200 OK v="28" time=4.76ms
+[P3] move 003 (0,2) 200 OK v="31" time=6.32ms
+[P1] move 004 (7,4) 200 OK v="33" time=4.71ms
+[P2] move 004 (7,2) 200 OK v="35" time=3.82ms
+[P4] move 004 (2,1) 200 OK v="37" time=4.40ms
+[P3] move 004 (1,3) 200 OK v="39" time=4.58ms
+[P2] move 005 (5,3) 200 OK v="41" time=4.08ms
+[P4] move 005 (9,4) 200 OK v="44" time=2.84ms
+[P4] move 006 (7,4) 200 OK v="50" time=17.12ms
+[P3] move 005 (0,4) 200 OK v="48" time=23.09ms
+[P1] move 005 (9,4) 200 OK v="51" time=26.84ms
+[P2] move 006 (0,2) 200 OK v="53" time=20.01ms
+[P4] move 007 (2,1) 200 OK v="56" time=3.88ms
+[P1] move 006 (3,0) 200 OK v="58" time=4.39ms
+[P3] move 006 (9,1) 200 OK v="60" time=4.85ms
+[P2] move 007 (8,1) 200 OK v="63" time=4.94ms
+[P4] move 008 (9,4) 200 OK v="64" time=2.74ms
+[P3] move 007 (5,0) 200 OK v="67" time=3.98ms
+[P1] move 007 (8,2) 200 OK v="70" time=4.87ms
+[P2] move 008 (5,1) 200 OK v="72" time=4.07ms
+[P3] move 008 (4,1) 200 OK v="74" time=2.96ms
+[P2] move 009 (4,2) 200 OK v="77" time=2.64ms
+[P4] move 009 (0,3) 200 OK v="80" time=17.00ms
+[P1] move 008 (5,1) 200 OK v="82" time=13.86ms
+[P1] move 009 (8,3) 200 OK v="85" time=3.36ms
+[P4] move 010 (9,1) 200 OK v="87" time=13.68ms
+[P3] move 009 (3,3) 200 OK v="90" time=24.86ms
+[P2] move 010 (2,4) 200 OK v="92" time=25.03ms
+[P3] move 010 (2,0) 200 OK v="94" time=2.98ms
+[P4] move 011 (5,4) 200 OK v="97" time=3.44ms
+[P2] move 011 (9,3) 200 OK v="100" time=3.10ms
+[P2] move 012 (9,4) 200 OK v="102" time=2.98ms
+[P1] move 010 (0,3) 200 OK v="104" time=22.73ms
+[P1] move 011 (4,0) 200 OK v="107" time=14.70ms
+[P2] move 013 (5,0) 200 OK v="110" time=21.36ms
+[P4] move 012 (6,4) 200 OK v="112" time=25.35ms
+[P3] move 011 (7,4) 200 OK v="115" time=25.37ms
+[P1] move 012 (6,2) 200 OK v="117" time=3.05ms
+[P2] move 014 (5,2) 200 OK v="119" time=3.15ms
+[P4] move 013 (1,1) 200 OK v="122" time=3.39ms
+[P1] move 013 (0,2) 200 OK v="125" time=3.07ms
+[P4] move 014 (9,3) 409 FlipError v= time=2.53ms :: no card at that position
+[P1] move 014 (2,4) 200 OK v="128" time=2.76ms
+[P1] move 015 (5,3) 200 OK v="135" time=15.10ms
+[P4] move 015 (4,2) 200 OK v="131" time=19.99ms
+[P3] move 012 (8,0) 200 OK v="137" time=28.31ms
+[P4] move 016 (4,4) 200 OK v="139" time=2.48ms
+[P1] move 016 (1,2) 200 OK v="141" time=12.79ms
+[P4] move 017 (6,1) 200 OK v="144" time=24.47ms
+[P1] move 017 (8,4) 200 OK v="150" time=16.45ms
+[P3] move 013 (6,3) 200 OK v="147" time=27.68ms
+[P4] move 018 (9,0) 200 OK v="152" time=13.69ms
+[P3] move 014 (2,2) 409 FlipError v= time=13.00ms :: second card is controlled
+[P1] move 018 (8,0) 200 OK v="155" time=14.18ms
+[P4] move 019 (6,3) 200 OK v="157" time=2.78ms
+[P3] move 015 (0,1) 200 OK v="159" time=2.35ms
+[P1] move 019 (2,0) 200 OK v="162" time=11.58ms
+[P4] move 020 (1,1) 200 OK v="166" time=26.11ms
+[P1] move 020 (6,0) 200 OK v="164" time=14.54ms
+[P3] move 016 (0,2) 200 OK v="168" time=25.73ms
+[P3] move 017 (7,0) 200 OK v="171" time=2.75ms
+[P4] move 021 (1,4) 200 OK v="174" time=3.19ms
+[P3] move 018 (5,1) 200 OK v="176" time=2.39ms
+[P4] move 022 (6,4) 200 OK v="178" time=2.10ms
+[P3] move 019 (8,3) 200 OK v="182" time=3.36ms
+[P4] move 023 (8,3) 200 OK v="185" time=19.66ms
+[P3] move 020 (2,3) 409 FlipError v= time=14.19ms :: second card is controlled
+[P3] move 021 (0,4) 200 OK v="189" time=13.41ms
+[P4] move 024 (2,3) 409 FlipError v= time=15.02ms :: second card is controlled
+[P3] move 022 (9,2) 200 OK v="191" time=2.40ms
+[P4] move 025 (5,1) 200 OK v="193" time=13.15ms
+[P4] move 026 (9,1) 200 OK v="195" time=14.30ms
+[P4] move 027 (1,4) 200 OK v="199" time=14.33ms
+[P4] move 028 (1,2) 200 OK v="201" time=22.28ms
+[P4] move 029 (4,2) 200 OK v="204" time=20.29ms
+[P4] move 030 (0,0) 200 OK v="206" time=15.00ms
+[P4] move 031 (9,2) 200 OK v="209" time=13.97ms
+[P4] move 032 (8,3) 200 OK v="211" time=13.60ms
+[P4] move 033 (5,2) 409 FlipError v= time=14.17ms :: no card at that position
+[P4] move 034 (7,2) 200 OK v="214" time=13.03ms
+[P4] move 035 (9,2) 200 OK v="216" time=15.03ms
+[P4] move 036 (2,4) 200 OK v="219" time=14.32ms
+[P4] move 037 (4,0) 200 OK v="221" time=13.32ms
+[P4] move 038 (0,3) 200 OK v="224" time=14.20ms
+[P4] move 039 (3,2) 200 OK v="226" time=12.95ms
+[P4] move 040 (9,0) 200 OK v="229" time=13.57ms
+[P4] move 041 (3,4) 200 OK v="231" time=14.55ms
+[P4] move 042 (5,0) 409 FlipError v= time=15.67ms :: no card at that position
+[P4] move 043 (9,4) 409 FlipError v= time=13.87ms :: no card at that position
+[P4] move 044 (5,4) 200 OK v="234" time=13.54ms
+[P4] move 045 (1,1) 200 OK v="236" time=13.35ms
+[P4] move 046 (5,0) 409 FlipError v= time=13.73ms :: no card at that position
+[P4] move 047 (3,1) 200 OK v="239" time=14.44ms
+[P4] move 048 (5,0) 409 FlipError v= time=14.82ms :: no card at that position
+[P4] move 049 (0,3) 200 OK v="243" time=24.87ms
+[P4] move 050 (1,2) 200 OK v="245" time=14.45ms
+[P4] move 051 (3,1) 200 OK v="248" time=14.01ms
+[P4] move 052 (6,3) 200 OK v="250" time=15.83ms
+[P4] move 053 (4,0) 200 OK v="253" time=13.87ms
+[P4] move 054 (4,1) 200 OK v="255" time=13.53ms
+[P4] move 055 (9,2) 200 OK v="258" time=15.12ms
+[P4] move 056 (9,3) 409 FlipError v= time=13.37ms :: no card at that position
+[P4] move 057 (5,2) 409 FlipError v= time=2.39ms :: no card at that position
+[P4] move 058 (0,0) 200 OK v="262" time=28.43ms
+[P4] move 059 (4,0) 409 FlipError v= time=12.48ms :: no card at that position
+[P4] move 060 (9,2) 200 OK v="266" time=14.43ms
+[P4] move 061 (8,2) 200 OK v="268" time=14.95ms
+[P4] move 062 (8,2) 200 OK v="271" time=14.59ms
+[P4] move 063 (5,0) 409 FlipError v= time=14.33ms :: no card at that position
+[P4] move 064 (5,0) 409 FlipError v= time=13.39ms :: no card at that position
+[P4] move 065 (3,4) 200 OK v="275" time=14.94ms
+[P4] move 066 (7,0) 200 OK v="277" time=15.06ms
+[P4] move 067 (6,1) 200 OK v="280" time=2.61ms
+[P4] move 068 (2,1) 200 OK v="282" time=24.74ms
+[P4] move 069 (2,4) 200 OK v="285" time=12.18ms
+[P4] move 070 (5,1) 200 OK v="287" time=14.10ms
+[P4] move 071 (0,4) 200 OK v="290" time=14.51ms
+[P4] move 072 (8,0) 200 OK v="292" time=15.01ms
+[P4] move 073 (0,0) 200 OK v="295" time=14.44ms
+[P4] move 074 (5,1) 200 OK v="297" time=3.50ms
+[P2] move 015 (2,3) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P2] move 016 (3,4) 200 OK v="300" time=15.97ms
+[P2] move 017 (3,2) 200 OK v="302" time=3.60ms
+[P2] move 018 (1,3) 200 OK v="305" time=25.10ms
+[P2] move 019 (2,2) 409 FlipError v= time=13.57ms :: second card is controlled
+[P2] move 020 (3,1) 200 OK v="309" time=15.14ms
+[P1] move 021 (2,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P2] move 021 (4,2) 200 OK v="311" time=13.34ms
+[P1] move 022 (3,4) 409 FlipError v= time=15.78ms :: no card at that position
+[P2] move 022 (6,4) 200 OK v="314" time=14.32ms
+[P2] move 023 (8,1) 200 OK v="316" time=2.91ms
+[P1] move 023 (6,2) 200 OK v="318" time=2.87ms
+[P2] move 024 (3,2) 409 FlipError v= time=2.21ms :: no card at that position
+[P1] move 024 (8,4) 200 OK v="321" time=2.34ms
+[P2] move 025 (9,3) 409 FlipError v= time=22.07ms :: no card at that position
+[P1] move 025 (9,3) 409 FlipError v= time=20.23ms :: no card at that position
+[P3] move 023 (2,3) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P2] move 026 (9,0) 200 OK v="324" time=12.61ms
+[P3] move 024 (8,1) 200 OK v="326" time=3.85ms
+[P2] move 027 (9,1) 200 OK v="328" time=13.67ms
+[P3] move 025 (1,4) 200 OK v="330" time=32.48ms
+[P2] move 028 (7,1) 200 OK v="333" time=21.88ms
+[P3] move 026 (4,4) 200 OK v="336" time=13.02ms
+[P2] move 029 (3,2) 409 FlipError v= time=13.99ms :: no card at that position
+[P3] move 027 (8,2) 200 OK v="339" time=2.73ms
+[P2] move 030 (2,0) 200 OK v="342" time=13.70ms
+[P2] move 031 (8,2) 200 OK v="345" time=14.69ms
+[P3] move 028 (2,0) 200 OK v="346" time=25.81ms
+[P3] move 029 (4,4) 200 OK v="348" time=13.56ms
+[P2] move 032 (9,0) 409 FlipError v= time=13.61ms :: no card at that position
+[P3] move 030 (4,4) 200 OK v="352" time=2.50ms
+[P2] move 033 (7,4) 200 OK v="354" time=2.56ms
+[P3] move 031 (6,0) 200 OK v="356" time=26.87ms
+[P2] move 034 (7,1) 200 OK v="358" time=25.42ms
+[P2] move 035 (9,3) 409 FlipError v= time=2.77ms :: no card at that position
+[P3] move 032 (7,2) 200 OK v="362" time=12.02ms
+[P3] move 033 (6,1) 200 OK v="364" time=15.43ms
+[P2] move 036 (8,0) 200 OK v="366" time=24.76ms
+[P3] move 034 (4,1) 409 FlipError v= time=2.88ms :: no card at that position
+[P3] move 035 (7,0) 200 OK v="369" time=2.06ms
+[P2] move 037 (9,2) 200 OK v="371" time=12.85ms
+[P3] move 036 (7,0) 409 FlipError v= time=22.62ms :: cannot select the same card twice
+[P2] move 038 (9,3) 409 FlipError v= time=14.57ms :: no card at that position
+[P2] move 039 (8,4) 200 OK v="375" time=13.43ms
+[P3] move 037 (9,4) 409 FlipError v= time=15.08ms :: no card at that position
+[P2] move 040 (1,0) 200 OK v="378" time=2.81ms
+[P3] move 038 (5,2) 409 FlipError v= time=2.46ms :: no card at that position
+[P3] move 039 (8,1) 200 OK v="380" time=3.07ms
+[P2] move 041 (8,1) 200 OK v="384" time=25.38ms
+[P3] move 040 (5,3) 200 OK v="382" time=20.11ms
+[P2] move 042 (9,2) 200 OK v="386" time=14.62ms
+[P3] move 041 (8,2) 200 OK v="389" time=12.68ms
+[P2] move 043 (3,2) 409 FlipError v= time=2.73ms :: no card at that position
+[P3] move 042 (8,2) 409 FlipError v= time=13.14ms :: cannot select the same card twice
+[P3] move 043 (5,2) 409 FlipError v= time=15.21ms :: no card at that position
+[P2] move 044 (1,4) 200 OK v="393" time=27.79ms
+[P2] move 045 (2,4) 200 OK v="396" time=2.75ms
+[P3] move 044 (1,4) 200 OK v="397" time=13.42ms
+[P3] move 045 (9,2) 200 OK v="399" time=2.46ms
+[P2] move 046 (9,4) 409 FlipError v= time=25.15ms :: no card at that position
+[P2] move 047 (6,4) 200 OK v="405" time=15.82ms
+[P3] move 046 (1,3) 200 OK v="403" time=28.00ms
+[P3] move 047 (2,0) 200 OK v="409" time=12.74ms
+[P2] move 048 (8,0) 200 OK v="407" time=14.37ms
+[P2] move 049 (0,0) 200 OK v="412" time=2.62ms
+[P3] move 048 (5,4) 200 OK v="415" time=13.02ms
+[P3] move 049 (3,0) 200 OK v="417" time=14.40ms
+[P2] move 050 (2,0) 409 FlipError v= time=25.88ms :: no card at that position
+[P2] move 051 (6,2) 200 OK v="421" time=3.09ms
+[P3] move 050 (5,1) 200 OK v="424" time=2.55ms
+[P3] move 051 (0,1) 409 FlipError v= time=2.35ms :: no card at that position
+[P3] move 052 (5,2) 409 FlipError v= time=22.54ms :: no card at that position
+[P2] move 052 (4,1) 409 FlipError v= time=27.39ms :: no card at that position
+[P3] move 053 (8,4) 200 OK v="432" time=14.37ms
+[P2] move 053 (6,0) 200 OK v="430" time=13.11ms
+[P3] move 054 (4,4) 200 OK v="434" time=2.43ms
+[P2] move 054 (8,0) 200 OK v="436" time=11.86ms
+[P3] move 055 (0,1) 409 FlipError v= time=24.33ms :: no card at that position
+[P2] move 055 (7,0) 200 OK v="440" time=14.74ms
+[P3] move 056 (0,3) 200 OK v="442" time=2.53ms
+[P2] move 056 (1,0) 200 OK v="444" time=3.10ms
+[P2] move 057 (0,2) 409 FlipError v= time=23.88ms :: no card at that position
+[P3] move 057 (1,0) 200 OK v="447" time=26.23ms
+[P3] move 058 (5,3) 200 OK v="450" time=13.54ms
+[P2] move 058 (1,2) 200 OK v="452" time=15.13ms
+[P2] move 059 (2,1) 200 OK v="454" time=12.51ms
+[P3] move 059 (8,3) 200 OK v="456" time=14.63ms
+[P2] move 060 (7,0) 200 OK v="459" time=14.58ms
+[P3] move 060 (3,1) 200 OK v="462" time=14.14ms
+[P2] move 061 (4,2) 200 OK v="464" time=3.11ms
+[P3] move 061 (0,3) 200 OK v="466" time=3.23ms
+[P2] move 062 (1,1) 200 OK v="469" time=2.43ms
+[P2] move 063 (9,3) 409 FlipError v= time=21.31ms :: no card at that position
+[P3] move 062 (5,0) 409 FlipError v= time=25.22ms :: no card at that position
+[P2] move 064 (3,4) 409 FlipError v= time=14.34ms :: no card at that position
+[P3] move 063 (1,3) 409 FlipError v= time=12.99ms :: no card at that position
+[P3] move 064 (9,2) 200 OK v="474" time=2.93ms
+[P2] move 065 (1,0) 200 OK v="476" time=12.12ms
+[P3] move 065 (2,2) 409 FlipError v= time=26.51ms :: second card is controlled
+[P2] move 066 (2,4) 200 OK v="479" time=16.38ms
+[P3] move 066 (4,1) 409 FlipError v= time=2.83ms :: no card at that position
+[P2] move 067 (5,1) 200 OK v="483" time=11.58ms
+[P3] move 067 (8,2) 200 OK v="485" time=23.72ms
+[P2] move 068 (4,2) 200 OK v="487" time=14.74ms
+[P2] move 069 (7,2) 200 OK v="490" time=2.98ms
+[P3] move 068 (0,2) 409 FlipError v= time=6.03ms :: no card at that position
+[P2] move 070 (7,0) 200 OK v="493" time=6.01ms
+[P3] move 069 (5,3) 200 OK v="496" time=2.97ms
+[P3] move 070 (6,0) 200 OK v="498" time=2.70ms
+[P2] move 071 (3,2) 409 FlipError v= time=2.77ms :: no card at that position
+[P3] move 071 (6,2) 200 OK v="502" time=17.13ms
+[P2] move 072 (4,3) 200 OK v="504" time=18.01ms
+[P3] move 072 (0,4) 200 OK v="508" time=12.59ms
+[P2] move 073 (8,1) 200 OK v="506" time=13.69ms
+[P3] move 073 (0,1) 409 FlipError v= time=14.94ms :: no card at that position
+[P2] move 074 (8,4) 200 OK v="512" time=15.15ms
+[P3] move 074 (1,2) 200 OK v="514" time=2.75ms
+[P2] move 075 (0,4) 200 OK v="516" time=12.57ms
+[P2] move 076 (4,1) 409 FlipError v= time=13.59ms :: no card at that position
+[P3] move 075 (8,3) 200 OK v="519" time=24.80ms
+[P2] move 077 (7,3) 200 OK v="521" time=15.18ms
+[P3] move 076 (3,1) 200 OK v="524" time=13.78ms
+[P2] move 078 (7,0) 200 OK v="526" time=2.48ms
+[P3] move 077 (0,3) 200 OK v="528" time=12.88ms
+[P4] move 075 (2,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P3] move 078 (9,1) 409 FlipError v= time=15.73ms :: no card at that position
+[P2] move 079 (3,1) 200 OK v="530" time=27.61ms
+[P2] move 080 (4,2) 200 OK v="533" time=2.48ms
+[P4] move 076 (6,0) 409 FlipError v= time=15.54ms :: no card at that position
+[P3] move 079 (8,4) 200 OK v="535" time=12.64ms
+[P3] move 080 (1,1) 200 OK v="537" time=14.36ms
+[P4] move 077 (0,1) 409 FlipError v= time=15.97ms :: no card at that position
+[P2] move 081 (3,2) 409 FlipError v= time=25.15ms :: no card at that position
+[P3] move 081 (7,3) 200 OK v="541" time=3.43ms
+[P2] move 082 (0,0) 200 OK v="543" time=11.79ms
+[P3] move 082 (4,2) 200 OK v="546" time=24.59ms
+[P2] move 083 (9,0) 409 FlipError v= time=15.04ms :: no card at that position
+[P4] move 078 (7,3) 200 OK v="547" time=30.01ms
+[P4] move 079 (9,1) 409 FlipError v= time=2.49ms :: no card at that position
+[P3] move 083 (9,1) 409 FlipError v= time=13.68ms :: no card at that position
+[P2] move 084 (0,2) 409 FlipError v= time=12.27ms :: no card at that position
+[P2] move 085 (3,2) 409 FlipError v= time=2.70ms :: no card at that position
+[P4] move 080 (1,3) 409 FlipError v= time=22.48ms :: no card at that position
+[P3] move 084 (0,4) 200 OK v="552" time=14.41ms
+[P3] move 085 (4,0) 409 FlipError v= time=2.15ms :: no card at that position
+[P4] move 081 (5,1) 200 OK v="557" time=14.39ms
+[P2] move 086 (1,2) 200 OK v="555" time=26.16ms
+[P2] move 087 (2,1) 200 OK v="559" time=3.02ms
+[P3] move 086 (0,0) 200 OK v="563" time=26.28ms
+[P4] move 082 (5,0) 409 FlipError v= time=15.42ms :: no card at that position
+[P4] move 083 (8,0) 200 OK v="566" time=13.62ms
+[P2] move 088 (3,2) 409 FlipError v= time=27.22ms :: no card at that position
+[P3] move 087 (6,4) 200 OK v="569" time=16.31ms
+[P2] move 089 (8,4) 200 OK v="571" time=3.58ms
+[P4] move 084 (7,3) 200 OK v="573" time=3.70ms
+[P3] move 088 (5,4) 200 OK v="576" time=4.35ms
+[P2] move 090 (7,3) 200 OK v="577" time=2.70ms
+[P4] move 085 (8,0) 200 OK v="580" time=2.29ms
+[P3] move 089 (0,1) 409 FlipError v= time=2.99ms :: no card at that position
+[P4] move 086 (6,2) 200 OK v="585" time=17.55ms
+[P3] move 090 (8,0) 200 OK v="586" time=15.45ms
+[P4] move 087 (9,4) 409 FlipError v= time=13.65ms :: no card at that position
+[P3] move 091 (0,1) 409 FlipError v= time=13.82ms :: no card at that position
+[P3] move 092 (6,3) 200 OK v="591" time=12.88ms
+[P4] move 088 (5,3) 409 FlipError v= time=14.47ms :: no card at that position
+[P4] move 089 (0,4) 200 OK v="593" time=2.87ms
+[P3] move 093 (3,3) 200 OK v="595" time=3.03ms
+[P3] move 094 (5,0) 409 FlipError v= time=24.24ms :: no card at that position
+[P4] move 090 (0,1) 409 FlipError v= time=25.63ms :: no card at that position
+[P3] move 095 (4,1) 409 FlipError v= time=2.84ms :: no card at that position
+[P4] move 091 (1,0) 200 OK v="600" time=2.84ms
+[P3] move 096 (5,0) 409 FlipError v= time=2.14ms :: no card at that position
+[P4] move 092 (3,4) 409 FlipError v= time=2.22ms :: no card at that position
+[P4] move 093 (6,1) 200 OK v="606" time=19.58ms
+[P3] move 097 (8,1) 200 OK v="603" time=21.21ms
+[P4] move 094 (0,1) 409 FlipError v= time=3.36ms :: no card at that position
+[P3] move 098 (3,4) 409 FlipError v= time=4.55ms :: no card at that position
+[P3] move 099 (1,2) 200 OK v="611" time=1.96ms
+[P4] move 095 (7,0) 200 OK v="614" time=25.61ms
+[P3] move 100 (6,0) 409 FlipError v= time=19.80ms :: no card at that position
+[P3] finished 100 moves.
+[P4] move 096 (3,3) 200 OK v="617" time=13.17ms
+[P4] move 097 (9,4) 409 FlipError v= time=13.67ms :: no card at that position
+[P4] move 098 (9,2) 200 OK v="620" time=13.61ms
+[P4] move 099 (6,2) 200 OK v="622" time=13.28ms
+[P4] move 100 (4,2) 200 OK v="625" time=15.68ms
+[P4] finished 100 moves.
+[P1] move 026 (2,3) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P1] move 027 (5,1) 200 OK v="627" time=19.92ms
+[P1] move 028 (0,2) 409 FlipError v= time=25.79ms :: no card at that position
+[P1] move 029 (3,2) 409 FlipError v= time=12.46ms :: no card at that position
+[P1] move 030 (3,4) 409 FlipError v= time=12.51ms :: no card at that position
+[P1] move 031 (3,1) 200 OK v="631" time=18.42ms
+[P1] move 032 (5,4) 200 OK v="633" time=18.16ms
+[P1] move 033 (3,1) 200 OK v="636" time=19.01ms
+[P1] move 034 (3,4) 409 FlipError v= time=13.37ms :: no card at that position
+[P1] move 035 (0,3) 200 OK v="640" time=18.71ms
+[P1] move 036 (4,0) 409 FlipError v= time=18.42ms :: no card at that position
+[P1] move 037 (9,0) 409 FlipError v= time=18.14ms :: no card at that position
+[P1] move 038 (7,4) 409 FlipError v= time=19.21ms :: no card at that position
+[P1] move 039 (3,3) 200 OK v="644" time=18.97ms
+[P1] move 040 (0,0) 200 OK v="646" time=19.36ms
+[P2] move 091 (2,3) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P2] move 092 (7,1) 409 FlipError v= time=15.85ms :: no card at that position
+[P2] move 093 (0,1) 409 FlipError v= time=12.68ms :: no card at that position
+[P2] move 094 (8,0) 200 OK v="649" time=14.59ms
+[P2] move 095 (1,1) 200 OK v="651" time=3.19ms
+[P2] move 096 (3,2) 409 FlipError v= time=3.61ms :: no card at that position
+[P2] move 097 (7,3) 200 OK v="654" time=27.83ms
+[P2] move 098 (4,4) 200 OK v="656" time=19.08ms
+[P2] move 099 (4,0) 409 FlipError v= time=13.53ms :: no card at that position
+[P2] move 100 (9,2) 200 OK v="659" time=13.52ms
+[P2] finished 100 moves.
+[P1] move 041 (4,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P1] move 042 (4,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P1] move 043 (7,0) 200 OK v="661" time=19.21ms
+[P1] move 044 (5,4) 200 OK v="663" time=2.59ms
+[P1] move 045 (7,2) 200 OK v="666" time=3.25ms
+[P1] move 046 (0,1) 409 FlipError v= time=22.60ms :: no card at that position
+[P1] move 047 (2,1) 200 OK v="670" time=2.74ms
+[P1] move 048 (8,4) 200 OK v="672" time=15.62ms
+[P1] move 049 (1,1) 200 OK v="675" time=12.91ms
+[P1] move 050 (3,3) 200 OK v="677" time=17.96ms
+[P1] move 051 (6,2) 200 OK v="680" time=2.36ms
+[P1] move 052 (2,3) 409 FlipError v= time=15.18ms :: second card is controlled
+[P1] move 053 (7,3) 200 OK v="684" time=12.66ms
+[P1] move 054 (9,1) 409 FlipError v= time=24.96ms :: no card at that position
+[P1] move 055 (6,3) 200 OK v="688" time=19.48ms
+[P1] move 056 (4,0) 409 FlipError v= time=19.07ms :: no card at that position
+[P1] move 057 (9,0) 409 FlipError v= time=19.18ms :: no card at that position
+[P1] move 058 (0,3) 200 OK v="692" time=13.13ms
+[P1] move 059 (8,2) 200 OK v="694" time=17.38ms
+[P1] move 060 (7,3) 200 OK v="697" time=12.76ms
+[P1] move 061 (1,3) 409 FlipError v= time=18.70ms :: no card at that position
+[P1] move 062 (9,0) 409 FlipError v= time=14.45ms :: no card at that position
+[P1] move 063 (8,0) 200 OK v="701" time=13.29ms
+[P1] move 064 (5,0) 409 FlipError v= time=16.76ms :: no card at that position
+[P1] move 065 (2,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P1] move 066 (3,3) 200 OK v="705" time=15.79ms
+[P1] move 067 (5,3) 409 FlipError v= time=15.61ms :: no card at that position
+[P1] move 068 (2,1) 200 OK v="709" time=20.26ms
+[P1] move 069 (1,0) 200 OK v="711" time=13.95ms
+[P1] move 070 (9,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P1] move 071 (4,3) 200 OK v="714" time=16.10ms
+[P1] move 072 (4,0) 409 FlipError v= time=4.26ms :: no card at that position
+[P1] move 073 (7,3) 200 OK v="718" time=3.57ms
+[P1] move 074 (0,3) 200 OK v="720" time=3.02ms
+[P1] move 075 (7,2) 200 OK v="723" time=16.28ms
+[P1] move 076 (7,1) 409 FlipError v= time=14.05ms :: no card at that position
+[P1] move 077 (6,0) 409 FlipError v= time=21.30ms :: no card at that position
+[P1] move 078 (6,4) 200 OK v="727" time=14.48ms
+[P1] move 079 (9,3) 409 FlipError v= time=21.99ms :: no card at that position
+[P1] move 080 (8,2) 200 OK v="731" time=15.63ms
+[P1] move 081 (9,0) 409 FlipError v= time=14.20ms :: no card at that position
+[P1] move 082 (4,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P1] move 083 (8,0) 200 OK v="735" time=12.68ms
+[P1] move 084 (0,3) 200 OK v="737" time=19.68ms
+[P1] move 085 (9,2) NETWORK_ERROR ReadTimeout: HTTPConnectionPool(host='localhost', port=8080): Read timed out. (read timeout=10)
+[P1] move 086 (0,1) 409 FlipError v= time=17.88ms :: no card at that position
+[P1] move 087 (6,2) 200 OK v="740" time=14.08ms
+[P1] move 088 (6,4) 200 OK v="742" time=12.70ms
+[P1] move 089 (5,1) 200 OK v="745" time=16.52ms
+[P1] move 090 (4,4) 200 OK v="747" time=29.28ms
+[P1] move 091 (6,3) 200 OK v="750" time=29.99ms
+[P1] move 092 (0,0) 200 OK v="752" time=27.60ms
+[P1] move 093 (3,0) 200 OK v="755" time=13.47ms
+[P1] move 094 (7,0) 200 OK v="757" time=15.11ms
+[P1] move 095 (1,4) 200 OK v="760" time=13.90ms
+[P1] move 096 (4,0) 409 FlipError v= time=14.71ms :: no card at that position
+[P1] move 097 (1,0) 200 OK v="764" time=14.26ms
+[P1] move 098 (5,2) 409 FlipError v= time=29.28ms :: no card at that position
+[P1] move 099 (6,2) 409 FlipError v= time=29.03ms :: no card at that position
+[P1] move 100 (4,0) 409 FlipError v= time=12.00ms :: no card at that position
+[P1] finished 100 moves.
+
+=== Summary ===
+Elapsed: 81.6894s
+Final ETag/version: "766"
+Final board validation: OK
